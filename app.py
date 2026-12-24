@@ -17,6 +17,8 @@ st.set_page_config(page_title="Food Nutrition Explorer", page_icon="🥗", layou
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 DATA_PATH = os.path.join(BASE, "data", "food_clean.csv")
+if not os.path.exists(DATA_PATH):
+    DATA_PATH = os.path.join(BASE, "food_clean.csv")
 
 NUTRIENTS = {
     "Energy (kcal/100g)": "energy-kcal_100g",
