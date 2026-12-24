@@ -154,7 +154,10 @@ for path in sorted(glob.glob(os.path.join(BASE, "individual_*.py"))):
         st.sidebar.error(f"Could not load {os.path.basename(path)}: {exc}")
 
 tab_names = ["Overview", "Distributions", "Relationships", "Product explorer"]
-tab_names += [f"👤 {m.TITLE}" for m in individual]
+tab_names += [
+    f"👤 {getattr(m, 'TITLE', m.__name__.replace('individual_', '').title())}"
+    for m in individual
+]
 tabs = st.tabs(tab_names)
 
 # ----------------------------------------------------------------------------
