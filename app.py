@@ -1033,7 +1033,7 @@ with tabsst.markdown("## 🔗 Nutritional Relationships"):
 # TAB 4: PRODUCT EXPLORER
 # ============================================================
 
-with tabsst.markdown("## 🔍 Product Explorer")
+with tabsst.markdown("## 🔍 Product Explorer"):
 
     st.write(
         "The Product Explorer allows users to examine individual "
