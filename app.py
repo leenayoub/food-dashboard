@@ -839,7 +839,7 @@ with tabsst.markdown("## 📈 Nutrient Distributions"):
 # TAB 3: RELATIONSHIPS
 # ============================================================
 
-with tabsst.markdown("## 🔗 Nutritional Relationships")
+with tabsst.markdown("## 🔗 Nutritional Relationships"):
 
     st.write(
         "This section explores relationships between nutritional "
