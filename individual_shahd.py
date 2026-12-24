@@ -55,7 +55,7 @@ def percent(value):
 
 
 def render(df):
-    st.title("🥗 " + TITLE)
+    st.title("" + TITLE)
     st.caption("Individual Component | Shahd Zughair | Student ID: 202211162")
     st.markdown(
         "Do more processed foods have worse Nutri-Scores? Use the filters to compare "
