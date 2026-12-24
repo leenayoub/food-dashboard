@@ -25,7 +25,6 @@ def render(df):
         if col in df.columns:
             df[col] = pd.to_numeric(df[col], errors="coerce")
 
-    st.title("" + TITLE)
 
     st.caption(
         "Individual Component | Farah Omar | Student ID: 202310385"
