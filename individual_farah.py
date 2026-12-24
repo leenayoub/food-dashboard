@@ -19,6 +19,9 @@ def render(df):
         "nova_group"
     ]
 
+    st.header("Nutritional Trade-off Explorer")
+    st.caption("Individual Analysis | Farah Omar | 202310385")
+
     for col in numeric_cols:
         if col in df.columns:
             df[col] = pd.to_numeric(df[col], errors="coerce")
