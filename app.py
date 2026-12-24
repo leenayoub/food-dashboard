@@ -642,7 +642,7 @@ with tabs[0]:
 # TAB 2: DISTRIBUTIONS
 # ============================================================
 
-with tabsst.markdown("## 📈 Nutrient Distributions")
+with tabsst.markdown("## 📈 Nutrient Distributions"):
 
     st.write(
         "This section investigates the distribution and variability "
