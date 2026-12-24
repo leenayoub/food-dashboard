@@ -54,7 +54,7 @@ def render(df):
     # PAGE TITLE AND INTRODUCTION
     # --------------------------------------------------------
 
-    st.header("🥗 Brand Nutrition Comparison")
+    st.header(" Brand Nutrition Comparison")
 
     st.caption(
         f"Individual Analysis | {TITLE}"
