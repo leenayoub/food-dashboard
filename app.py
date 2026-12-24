@@ -323,3 +323,39 @@ st.caption(
     "Team: Leen Mohammed (202310323), Farah Omar (202310385), Shahd Zughair (202211162). "
     "Data: Open Food Facts via Kaggle (kanchana1990), ODbL licence."
 )
+
+
+import streamlit as st
+
+from dashboard_style import apply_style
+
+import individual_farah
+import individual_leen
+import individual_shahd
+
+st.set_page_config(
+    page_title="Nutrition Dashboard",
+    layout="wide"
+)
+
+# Apply the same design to all components
+apply_style()
+
+# Select student component
+page = st.sidebar.selectbox(
+    "Select Analysis",
+    [
+        "Farah",
+        "Leen",
+        "Shahd"
+    ]
+)
+
+if page == "Farah":
+    individual_farah.render(df)
+
+elif page == "Leen":
+    individual_leen.render(df)
+
+elif page == "Shahd":
+    individual_shahd.render(df)
