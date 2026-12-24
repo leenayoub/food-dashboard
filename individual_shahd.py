@@ -12,7 +12,7 @@ import plotly.express as px
 import streamlit as st
 
 AUTHOR = "Shahd Zughair - 202211162"
-TITLE = f"{AUTHOR} | Processing vs Nutri-Score"
+TITLE = "Shahd Zughair (202211162)"
 
 GRADES = ["A", "B", "C", "D", "E"]
 # Official Nutri-Score colours, so the chart reads like the label on a package
