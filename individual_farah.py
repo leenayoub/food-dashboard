@@ -3,7 +3,6 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 
-TITLE = "Farah Omar - 202310385 | Nutritional Trade-off Explorer"
 
 
 def render(df):
