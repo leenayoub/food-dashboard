@@ -398,7 +398,6 @@ tabs = st.tabs(tab_names)
 # ============================================================
 
 with tabs[0]:
-
     st.markdown("## 📊 Dashboard Overview")
 
     st.write(
@@ -642,7 +641,9 @@ with tabs[0]:
 # TAB 2: DISTRIBUTIONS
 # ============================================================
 
-with tabsst.markdown("## 📈 Nutrient Distributions"):
+with tabs[1]:
+    st.markdown("## 📈 Nutrient Distributions")
+    
 
     st.write(
         "This section investigates the distribution and variability "
@@ -839,7 +840,9 @@ with tabsst.markdown("## 📈 Nutrient Distributions"):
 # TAB 3: RELATIONSHIPS
 # ============================================================
 
-with tabsst.markdown("## 🔗 Nutritional Relationships"):
+
+with tabs[2]:
+    st.markdown("## 🔗 Nutritional Relationships")    
 
     st.write(
         "This section explores relationships between nutritional "
@@ -1033,7 +1036,9 @@ with tabsst.markdown("## 🔗 Nutritional Relationships"):
 # TAB 4: PRODUCT EXPLORER
 # ============================================================
 
-with tabsst.markdown("## 🔍 Product Explorer"):
+
+with tabs[3]:
+    st.markdown("## 🔍 Product Explorer")    
 
     st.write(
         "The Product Explorer allows users to examine individual "
