@@ -501,7 +501,7 @@ with tabs[0]:
 
         st.plotly_chart(
             fig,
-            width="stretch)
+            width="stretch")
 
         st.caption(
             "This visualization compares nutritional quality, "
