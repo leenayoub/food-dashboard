@@ -6,6 +6,7 @@ Dataset: Global Food Nutrition Database (10k Products), Open Food Facts snapshot
 Run locally: streamlit run app.py
 """
 
+import base64
 import glob
 import importlib.util
 import os
@@ -28,6 +29,37 @@ st.set_page_config(
 )
 
 apply_style()
+
+
+def add_food_background():
+    """Light repeating food pattern behind every page."""
+    svg = """
+    <svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'>
+      <g font-size='38' opacity='0.12'>
+        <text x='15' y='55'>🍎</text>
+        <text x='135' y='45'>🥕</text>
+        <text x='75' y='125'>🥑</text>
+        <text x='185' y='140'>🍞</text>
+        <text x='20' y='205'>🧀</text>
+        <text x='125' y='215'>🍓</text>
+      </g>
+    </svg>
+    """
+    encoded = base64.b64encode(svg.encode("utf-8")).decode()
+    st.markdown(
+        f"""
+        <style>
+        .stApp {{
+            background-image: url("data:image/svg+xml;base64,{encoded}") !important;
+            background-repeat: repeat !important;
+        }}
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+add_food_background()
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 
