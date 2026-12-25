@@ -156,6 +156,54 @@ df_all = load_data()
 st.title("🥗 Food Nutrition Explorer")
 
 st.markdown("""
+<style>
+[class*="st-key-intro_"] {
+    background: #FFFFFF;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+[class*="st-key-intro_"] p,
+[class*="st-key-intro_"] li {
+    color: #262730;
+}
+/* White box around every text block on every tab */
+[data-testid="stMain"] [data-testid="stMarkdown"]:has(p, ul, ol) {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 0.8rem 1.1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+[data-testid="stMain"] [data-testid="stMarkdown"] p,
+[data-testid="stMain"] [data-testid="stMarkdown"] li {
+    color: #262730;
+}
+/* The intro already has its own boxes */
+[class*="st-key-intro_"] [data-testid="stMarkdown"] {
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
+/* Box colours: soft green for text, soft orange for headings */
+[data-testid="stMain"] [data-testid="stMarkdown"]:has(p, ul, ol),
+[class*="st-key-intro_"] {
+    background: #F1F8F2 !important;
+    border-left: 6px solid #2E7D32 !important;
+}
+[data-testid="stMain"] [data-testid="stHeading"] {
+    background: #FFF4E5;
+    border-left: 6px solid #EE8100;
+    border-radius: 12px;
+    padding: 0.3rem 1.1rem;
+}
+[class*="st-key-intro_"] [data-testid="stMarkdown"] {
+    background: transparent !important;
+    border-left: none !important;
+}
+</style>
+""", unsafe_allow_html=True)
+
+with st.container(border=True, key="intro_about"):
+    st.markdown("""
 ### Exploring Global Food Nutrition Patterns
 
 Welcome to the Food Nutrition Explorer, an interactive dashboard
@@ -169,7 +217,10 @@ levels, calorie content, and nutrient composition across countries.
 The dashboard combines interactive visualizations, filtering
 controls, and linked views to support data exploration and
 identify meaningful nutritional patterns.
+""")
 
+with st.container(border=True, key="intro_howto"):
+    st.markdown("""
 **How to use this dashboard:**
 
 - Use the sidebar to filter products by country and nutritional characteristics.
