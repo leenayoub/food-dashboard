@@ -10,6 +10,7 @@ Interactive Streamlit + Plotly app on the cleaned Open Food Facts data (9,396 pr
 1. Push this folder to a public GitHub repository (app.py, requirements.txt, data/food_clean.csv).
 2. Go to https://share.streamlit.io, sign in with GitHub, click "Create app".
 3. Choose the repository, branch and main file `app.py`, then Deploy.
+4. https://food-dashboard-khyot9c5y4kbpwntcbovqr.streamlit.app/ < linkk of our streamlit
 
 ## Structure
 - `app.py` team app (filters, cross-filtering, histogram, box/violin, scatter, heatmap, explorer)
